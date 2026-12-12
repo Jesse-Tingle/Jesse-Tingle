@@ -22,7 +22,9 @@ I'm a full-stack software engineer focused on building practical, user-friendly 
 ⚡ Fun fact: <strong>I have a dog that no one can guess the correct breed.</strong> <br>
 
 # 🚀Featured Projects
-
+- HomeKeeper:
+     Live Demo: <a href="https://home-keeper-alpha.vercel.app" target="_blank"></a><br>
+     GitHub:  <a href="https://github.com/Jesse-Tingle/HomeKeeper" target="_blank"></a><br>
 
 # 💻Tech Stack
 Frontend: JavaScript, HTML5, CSS3, Bootstrap, Less, React, React Router, Redux, Styled Components, SASS
