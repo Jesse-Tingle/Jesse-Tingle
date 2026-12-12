@@ -1,47 +1,104 @@
-<span align="center">
-  
- # Hello, I'm Jesse Tingle! :wave:
+# Hi, I'm Jesse Tingle 👋
 
- ## Software Engineer
+### Full-Stack Software Engineer
 
-I'm a full-stack software engineer focused on building practical, user-friendly web apps with React, JavaScript, Node, and PostgreSQL. I enjoy turning messy real-world problems into clean, usable tools — especially apps involving productivity, collaboration, and everyday life.
+I'm a full-stack software engineer with a background in graphic design
+and a passion for building practical, user-friendly web applications.
 
-### Portfolio: <a href="https://www.jessetingle.com">jessetingle.com</a>
-</span>
+I enjoy working across the stack, from designing intuitive interfaces
+in React to developing REST APIs and relational databases with
+Node.js, Express, and PostgreSQL.
 
-<br>
-🌱 Currently Learning:<br>
-&emsp;- Advanced React patterns<br>
-&emsp;- Backend architecture with Node and Express<br>
-&emsp;- PostgreSQL schema design<br>
-&emsp;- Building polished full-stack portfolio projects<br>
-👯 I’m looking to collaborate on <strong>Open Source</strong> <br>
-💻 All of my projects are available at <strong>https://github.com/jesse-tingle</strong> <br>
-📫 How to reach me: <strong>jtingle0@gmail.com</strong> <br>
-😄 Pronouns: <strong>They/Them</strong> <br>
-⚡ Fun fact: <strong>I have a dog that no one can guess the correct breed.</strong> <br>
+My background in graphic design influences how I approach software
+development, with an emphasis on usability, accessibility, and
+visual consistency.
 
-# 🚀Featured Projects
-&emsp;- HomeKeeper:<br>
-&emsp;&emsp;&emsp;Live Demo: <a href="https://home-keeper-alpha.vercel.app" target="_blank">https://home-keeper-alpha.vercel.app</a><br>
-&emsp;&emsp;&emsp;GitHub:  <a href="https://github.com/Jesse-Tingle/HomeKeeper" target="_blank"> https://github.com/Jesse-Tingle/HomeKeeper </a><br>
+📍 Indiana, USA • They/Them
 
-# 💻Tech Stack
-Frontend: JavaScript, HTML5, CSS3, Bootstrap, Less, React, React Router, Redux, Styled Components, SASS
+[LinkedIn](https://www.linkedin.com/in/jesse-tingle/) ·
+[Email](mailto:jtingle0@gmail.com)
 
-Backend: Python, Express, NodeJS
+---
 
-Databases: MySQL, Postgres
+## Featured Projects
 
-Tools: Netlify, Heroku, NPM, Adobe Illustrator, Adobe Lightroom, Adobe Photoshop, Canva, Figma
-         
-![](https://github-readme-stats.vercel.app/api?username=Jesse-Tingle&theme=city_light&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Jesse-Tingle&theme=city_light&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jesse-Tingle&theme=city_light&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### 🏠 HomeKeeper
 
-<br>
-## Connect With Me<br>
-- Portfolio: <a href="https://www.jessetingle.com" target="_blank">jessetingle.com</a><br>
-- Blog: <a href="https://jesse-tingle.github.io" target="_blank">https://jesse-tingle.github.io</a><br>
-- Email: jtingle0@gmail.com<br>
-- GitHub: <a href="https://github.com/Jesse-Tingle" target="_blank">https://github.com/Jesse-Tingle</a><br>
+A full-stack home maintenance management platform that helps
+homeowners organize properties, track household assets, and
+maintain detailed service and repair records.
+
+- Designed a relational PostgreSQL database supporting multiple properties.
+- Developed RESTful APIs with authentication and authorization.
+- Built a responsive React interface with protected routes.
+- Implemented centralized error handling and input validation.
+
+**Technologies:** React, JavaScript, Vite, Node.js, Express,
+PostgreSQL, JWT, Zod
+
+[Live Demo](https://home-keeper-alpha.vercel.app) ·
+[Source Code](https://github.com/Jesse-Tingle/HomeKeeper)
+
+### 🧩 Conway's Game of Life
+
+An interactive visualization of Conway's cellular automaton,
+demonstrating algorithmic problem-solving, state management,
+and simulation logic.
+
+- Implemented generation-based simulation logic.
+- Developed interactive grid controls.
+- Added adjustable simulation speeds and generation tracking.
+
+**Technologies:** React, JavaScript, CSS
+
+[Source Code](https://github.com/Jesse-Tingle/Conway-s-Game-of-Life)
+
+### 🎯 Coach Me
+
+A collaborative development project designed to connect coaches
+with clients and support goal management.
+
+My contributions included:
+
+- Developing client search functionality.
+- Implementing backend endpoints for goal management.
+- Refining dashboard layouts based on UX feedback.
+- Collaborating with developers through Git-based workflows.
+
+**Technologies:** React, JavaScript, Node.js, Express
+
+[Frontend](https://github.com/Jesse-Tingle/coach-me-fe) ·
+[Backend](https://github.com/Jesse-Tingle/coach-me-be)
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|----------|--------------|
+| Languages | JavaScript, Python, SQL, HTML5, CSS3 |
+| Frontend | React, Redux, React Router, Sass, Styled Components |
+| Backend | Node.js, Express, REST APIs |
+| Databases | PostgreSQL, MySQL |
+| Development Tools | Git, GitHub, npm, Vite |
+| Deployment | Vercel, Netlify, Heroku |
+| Design | Figma, Adobe Illustrator, Adobe Photoshop |
+
+---
+
+## Currently Learning
+
+- TypeScript
+- Automated testing and test-driven development
+- Continuous integration and deployment
+- Backend architecture and database optimization
+
+---
+
+## Let's Connect
+
+I'm interested in software engineering opportunities,
+collaborative projects, and open-source development.
+
+[LinkedIn](https://www.linkedin.com/in/jesse-tingle/) ·
+[Email](mailto:jtingle0@gmail.com)
