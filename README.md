@@ -22,7 +22,7 @@ I'm a full-stack software engineer focused on building practical, user-friendly 
 ⚡ Fun fact: <strong>I have a dog that no one can guess the correct breed.</strong> <br>
 
 # 🚀Featured Projects
-- HomeKeeper:
+- HomeKeeper:<br>
      Live Demo: <a href="https://home-keeper-alpha.vercel.app" target="_blank">https://home-keeper-alpha.vercel.app</a><br>
      GitHub:  <a href="https://github.com/Jesse-Tingle/HomeKeeper" target="_blank"> https://github.com/Jesse-Tingle/HomeKeeper </a><br>
 
