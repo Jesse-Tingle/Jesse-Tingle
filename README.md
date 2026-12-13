@@ -52,7 +52,7 @@ and simulation logic.
 **Technologies:** React, JavaScript, CSS
 
 [Live Demo](https://jt-cgol.netlify.app/) ·
-[Source Code](https://github.com/Jesse-Tingle/Conway-s-Game-of-Life)
+[Source Code](https://github.com/Jesse-Tingle/conways-game-of-life)
 
 ### 🎯 Coach Me
 
